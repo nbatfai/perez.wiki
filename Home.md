@@ -66,7 +66,7 @@ To run Samu, type the following command
 ```
 If you use ncurses you will see something like this:
 
-![Samu TUI](https://cloud.githubusercontent.com/assets/3148120/9903283/944ed5a2-5c75-11e5-9f97-ca200944edbe.png)
+![pereztui](https://cloud.githubusercontent.com/assets/3148120/10558577/2b36c840-74d5-11e5-9174-f5f8bd263cb3.png)
 
 In another terminal window, run the command
 ```
